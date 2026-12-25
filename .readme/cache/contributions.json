@@ -1,5 +1,5 @@
 {
- "total": 5785,
+ "total": 5802,
  "weeks": [
   [
    {
@@ -1948,10 +1948,14 @@
    },
    {
     "date": "2026-12-24",
-    "level": 0,
-    "count": 0
+    "level": 1,
+    "count": 1
    },
-   null,
+   {
+    "date": "2026-12-25",
+    "level": 1,
+    "count": 16
+   },
    null
   ]
  ]
