@@ -1,6 +1,6 @@
 {
  "user": {
-  "public_repos": 206,
+  "public_repos": 205,
   "followers": 35,
   "created_at": "2021-10-17T12:59:32Z"
  },
@@ -9,7 +9,7 @@
  "languages": [
   [
    "Dart",
-   8251.534153362187
+   7894.014923110161
   ],
   [
    "JavaScript",
@@ -73,68 +73,6 @@
    [
     "Carbon-Footprint-Calculator",
     401
-   ]
-  ],
-  "Dart": [
-   [
-    "safe-connect-app",
-    429618
-   ],
-   [
-    "Food_Delivery_App_UI",
-    283966
-   ],
-   [
-    "worli-dairy",
-    221234
-   ],
-   [
-    "decarbonus",
-    193285
-   ],
-   [
-    "affirmation",
-    127820
-   ],
-   [
-    "partner_selfie",
-    118312
-   ],
-   [
-    "quickslot",
-    108688
-   ],
-   [
-    "Carbon-Foot-Print-Calculator",
-    80484
-   ],
-   [
-    "HTS_CarbonFoot_Print_Calculator",
-    73469
-   ],
-   [
-    "ios_appointment_app",
-    67235
-   ],
-   [
-    "pomodoro_app",
-    64030
-   ],
-   [
-    "my_amplify_app",
-    56730
-   ],
-   [
-    "chat_gpt_clone",
-    38621
-   ],
-   [
-    "PingoLearn-Assignment",
-    36720
-   ],
-   [
-    "picapool",
-    36211
    ]
   ],
   "TypeScript": [
@@ -235,6 +173,68 @@
    [
     "version-bump",
     8614
+   ]
+  ],
+  "Dart": [
+   [
+    "safe-connect-app",
+    429618
+   ],
+   [
+    "Food_Delivery_App_UI",
+    283966
+   ],
+   [
+    "worli-dairy",
+    221234
+   ],
+   [
+    "decarbonus",
+    193285
+   ],
+   [
+    "partner_selfie",
+    118312
+   ],
+   [
+    "quickslot",
+    108688
+   ],
+   [
+    "Carbon-Foot-Print-Calculator",
+    80484
+   ],
+   [
+    "HTS_CarbonFoot_Print_Calculator",
+    73469
+   ],
+   [
+    "ios_appointment_app",
+    67235
+   ],
+   [
+    "pomodoro_app",
+    64030
+   ],
+   [
+    "my_amplify_app",
+    56730
+   ],
+   [
+    "chat_gpt_clone",
+    38621
+   ],
+   [
+    "PingoLearn-Assignment",
+    36720
+   ],
+   [
+    "picapool",
+    36211
+   ],
+   [
+    "mixing-animation",
+    32555
    ]
   ],
   "Python": [
